@@ -34,24 +34,21 @@
             </li>
         </ul>
 
-        <form class="form-inline my-2 my-lg-0">
+        <div class="form-inline my-2 my-lg-0">
+    <button type="button" class="btn btn-outline-success">
+        Welecome Cashier
+    </button>
 
-            <button type="button" class="btn btn-outline-success">
-                Welecome Cashier
-            </button>
-
-            <form method="POST" action="{{ route('logout') }}" class="d-inline">
-                @csrf
-                <button type="submit"
-                        data-toggle="tooltip"
-                        title="Logout"
-                        class="btn btn-outline-danger mx-1">
-                    <i class="fa fa-sign-out fa-fw"></i>
-                </button>
-            </form>
-
-        </form>
-
+    <form method="POST" action="{{ route('logout') }}" class="d-inline">
+        @csrf
+        <button type="submit"
+                data-toggle="tooltip"
+                title="Logout"
+                class="btn btn-outline-danger mx-1">
+            <i class="fa fa-sign-out fa-fw"></i>
+        </button>
+    </form>
+</div>
     </div>
 </nav>
 <!-- Fin de la barre de navigation -->
